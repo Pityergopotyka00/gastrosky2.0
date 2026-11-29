@@ -1,17 +1,85 @@
 {
-  "checked_at": "2026-11-28T12:05:27.062Z",
+  "checked_at": "2026-11-29T12:18:41.608Z",
   "total_products": 1219,
   "checked": 80,
-  "ok": 78,
-  "failed": 2,
+  "ok": 61,
+  "failed": 19,
   "skipped": 1139,
   "problems": [
     {
-      "id": "coldline:a140-2me",
+      "id": "coldline:af80-2t",
       "status": "request_failed"
     },
     {
-      "id": "coldline:a55-1bfh",
+      "id": "coldline:ts17-1b-760",
+      "status": "request_failed"
+    },
+    {
+      "id": "coldline:ts17-1mjr-710",
+      "status": "request_failed"
+    },
+    {
+      "id": "coldline:vp25-13nl",
+      "status": "request_failed"
+    },
+    {
+      "id": "coldline:w5u",
+      "status": "request_failed"
+    },
+    {
+      "id": "coldline:w6f",
+      "status": "request_failed"
+    },
+    {
+      "id": "coldline:yp20-9n",
+      "status": "request_failed"
+    },
+    {
+      "id": "fagor:19001676",
+      "status": "request_failed"
+    },
+    {
+      "id": "fagor:19001677",
+      "status": "request_failed"
+    },
+    {
+      "id": "fagor:19001679",
+      "status": "request_failed"
+    },
+    {
+      "id": "fagor:19001680",
+      "status": "request_failed"
+    },
+    {
+      "id": "fagor:19001681",
+      "status": "request_failed"
+    },
+    {
+      "id": "fagor:19001980",
+      "status": "request_failed"
+    },
+    {
+      "id": "fagor:19001981",
+      "status": "request_failed"
+    },
+    {
+      "id": "fagor:19001982",
+      "status": "request_failed"
+    },
+    {
+      "id": "fagor:19001983",
+      "status": "request_failed"
+    },
+    {
+      "id": "fagor:19004709",
+      "status": "HTTP_403"
+    },
+    {
+      "id": "fagor:19004713",
+      "status": "HTTP_403"
+    },
+    {
+      "id": "fagor:19048496",
       "status": "request_failed"
     }
   ]
