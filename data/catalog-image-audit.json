@@ -1,9 +1,130 @@
 {
-  "checked_at": "2026-12-03T02:50:48.461Z",
+  "checked_at": "2026-12-04T04:39:05.972Z",
   "total_products": 1219,
   "checked": 80,
-  "ok": 80,
-  "failed": 0,
+  "ok": 50,
+  "failed": 30,
   "skipped": 1139,
-  "problems": []
+  "problems": [
+    {
+      "id": "hendi:240410",
+      "status": "HTTP_404"
+    },
+    {
+      "id": "hendi:240472",
+      "status": "HTTP_404"
+    },
+    {
+      "id": "krupps:catalog2024-1153",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-207035",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-207054",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-208035",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-208052",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-208054",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-208055",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-208057",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-543300k",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-640200",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800052",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800057",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800200",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800201",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800202",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800211",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800216k",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800220k",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:C432-S",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:C537-BTS",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:C537T-BT",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:C537T-BTS",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:C537T-S",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:C640-BT",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:CH110-BTS",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:CH110-S",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:EL50E",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:EL50E-A",
+      "status": "request_failed"
+    }
+  ]
 }
