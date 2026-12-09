@@ -1,257 +1,165 @@
 {
-  "checked_at": "2026-12-08T14:44:48.086Z",
+  "checked_at": "2026-12-09T17:08:35.896Z",
   "total_products": 1219,
   "checked": 80,
-  "ok": 18,
-  "failed": 62,
+  "ok": 41,
+  "failed": 39,
   "skipped": 1139,
   "problems": [
     {
-      "id": "maxima:09400207",
+      "id": "modular:R70-40CPE-1V26-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400208",
+      "id": "modular:R70-40CPG-1V26-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400210",
+      "id": "modular:R70-40FRER-2V8-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400409",
+      "id": "modular:R70-40FRGV-1V13-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400410",
+      "id": "modular:R70-40FTG-CL-T",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400801",
+      "id": "modular:R70-80FRGV-2V13-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400806",
+      "id": "modular:R90-120PCG-T",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400815",
+      "id": "modular:R90-40CPE-1V40-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400816",
+      "id": "modular:R90-40FRGL-1V17-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400839",
+      "id": "modular:R90-40FRGV-1V13-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400843",
+      "id": "modular:R90-40FRGV-1V22-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400847",
+      "id": "modular:R90-40FTG-L-T",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400850",
+      "id": "modular:R90-80CFG",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400900",
+      "id": "modular:R90-80CFGE",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09400941",
+      "id": "modular:R90-80FRGL-2V17-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09402340",
+      "id": "modular:R90-80FRGV-2V13-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09402370",
+      "id": "modular:R90-80FRGV-2V22-P",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09403000",
+      "id": "modular:R90-80PCG-T",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09404001",
+      "id": "sistemaproject:catalog2025-30740",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09404025",
+      "id": "sistemaproject:40-a",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09404026",
+      "id": "sistemaproject:50-a",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09404031",
+      "id": "sistemaproject:catalog2025-ac360",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09405006",
+      "id": "sistemaproject:catalog2025-ac410",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09405007",
+      "id": "sistemaproject:alpha-50",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09405008",
+      "id": "sistemaproject:ax-50",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09405010",
+      "id": "sistemaproject:bottle-wash",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09405029",
+      "id": "sistemaproject:catalog2025-cpp3501",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09501202",
+      "id": "sistemaproject:catalog2025-cpp3521",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09506005",
+      "id": "sistemaproject:catalog2025-cpp4001",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09506006",
+      "id": "sistemaproject:catalog2025-cpp4021",
       "status": "request_failed"
     },
     {
-      "id": "maxima:09506007",
+      "id": "sistemaproject:catalog2025-cpp5001",
       "status": "request_failed"
     },
     {
-      "id": "modular:F60/30BME/T",
+      "id": "sistemaproject:catalog2025-cpp5002",
       "status": "request_failed"
     },
     {
-      "id": "modular:F60/30CPE/1V14/T",
+      "id": "sistemaproject:catalog2025-cpp5003",
       "status": "request_failed"
     },
     {
-      "id": "modular:F60/30FRES/1V10/T",
+      "id": "sistemaproject:catalog2025-cpp5004",
       "status": "request_failed"
     },
     {
-      "id": "modular:F60/30FRESE/1V10/T",
+      "id": "sistemaproject:catalog2025-cpp6001",
       "status": "request_failed"
     },
     {
-      "id": "modular:F60/30FRGV/1V8/T",
+      "id": "sistemaproject:catalog2025-cpp6002",
       "status": "request_failed"
     },
     {
-      "id": "modular:F60/30FTG/L/T",
+      "id": "sistemaproject:catalog2025-cpp6003",
       "status": "request_failed"
     },
     {
-      "id": "modular:F60/30FTG/SR/T",
+      "id": "sistemaproject:catalog2025-cppa01",
       "status": "request_failed"
     },
     {
-      "id": "modular:F60/30GRLG/T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/30PCE/T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/30PCEE/T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/30PVE/T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/30SPE/T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/60BME/T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/60CFGE",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/60CPE/1V30/T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60-60FRES-2V10-T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/60FRESE/2V10/T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60-60FRGV-2V8-T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/60FTG/SLR/T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/60PCE/T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/90CFE",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/90CFGE",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F60/90PCE/T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F65-70CPE-1V40-T",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F70-40CPE-1V40-P",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F70-40CPG-1V40-P",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F70-40FRES-1V10-P",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F70-70CFGB",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F70-70FRGV-2V13-P",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F70-70PCGB-A",
-      "status": "request_failed"
-    },
-    {
-      "id": "modular:F70-80TPE-A",
+      "id": "sistemaproject:catalog2025-cppa02",
       "status": "request_failed"
     }
   ]
