@@ -1,241 +1,169 @@
 {
-  "checked_at": "2026-12-10T18:41:29.233Z",
+  "checked_at": "2026-12-11T19:55:55.623Z",
   "total_products": 1219,
   "checked": 80,
-  "ok": 22,
-  "failed": 58,
+  "ok": 40,
+  "failed": 40,
   "skipped": 1139,
   "problems": [
     {
-      "id": "sistemaproject:catalog2025-cptc02",
+      "id": "tecnodom:armadio-700",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:ct-320",
+      "id": "tecnodom:variant:tdv-orizzontale-arredamento-neutro-lavelli-a-giorno-70",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct137",
+      "id": "tecnodom:variant:tdv-orizzontale-arredamento-neutro-pensili-armadiati-80",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct166",
+      "id": "tecnodom:variant:tdv-orizzontale-arredamento-neutro-tavoli-a-giorno-60",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct167",
+      "id": "tecnodom:variant:tdv-orizzontale-arredamento-neutro-tavoli-armadiati-100",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct168",
+      "id": "tecnodom:variant:tdv-orizzontale-espositori-refrigerati-m-1000-100",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct186",
+      "id": "tecnodom:variant:tdv-orizzontale-espositori-refrigerati-m-80-100",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct441",
+      "id": "tecnodom:variant:tdv-orizzontale-espositori-refrigerati-m-90-100",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct442",
+      "id": "tecnodom:variant:tdv-orizzontale-espositori-refrigerati-mr-80-100",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct443",
+      "id": "tecnodom:variant:tdv-orizzontale-espositori-refrigerati-mr-9-5-vcc-w-100",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct446",
+      "id": "tecnodom:variant:tdv-orizzontale-espositori-refrigerati-mr-95-100",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct447",
+      "id": "tecnodom:variant:tdv-orizzontale-espositori-refrigerati-vigo-78-100",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct448",
+      "id": "tecnodom:variant:tdv-orizzontale-espositori-refrigerati-vigo-90-100",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct451",
+      "id": "tecnodom:variant:tdv-orizzontale-saladette-saladette-pizza-sl02c6",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct452",
+      "id": "tecnodom:variant:tdv-orizzontale-saladette-saladette-sl02",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct453",
+      "id": "tecnodom:variant:tdv-orizzontale-saladette-saladette-sl03",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct456",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-tavolo-60-tf02",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct457",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-tavolo-60-tf03",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct458",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-tavolo-eko-pizza-pz02",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct480",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-tavolo-eko-pizza-pz02c6",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct481",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-tavolo-mid-gastronomia-tn-bt-tf02",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct482",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-tavolo-mid-gastronomia-tn-bt-tf03",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct483",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-tavolo-mid-pasticceria-tp02",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct484",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-tavolo-mid-pasticceria-tp03",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ct485",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-tavolo-mid-pizza-pz02",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ctabt",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-tavolo-mid-pizza-pz03",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ctaf",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-vetrina-refrigerata-ingredienti-pizza-120",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ctdd",
+      "id": "tecnodom:variant:tdv-orizzontale-tavoli-refrigerati-vetrina-refrigerata-ingredienti-pizza-140",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ctrc",
+      "id": "tecnodom:variant:tdv-verticale-murali-refrigerati-lido-100",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ctsez",
+      "id": "tecnodom:variant:tdv-verticale-murali-refrigerati-stromboli-90-125",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ctta",
+      "id": "tecnodom:variant:tdv-verticale-murali-refrigerati-stromboli-90-b-125",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-ctx",
+      "id": "tecnodom:variant:tdv-verticale-murali-refrigerati-vulcano-60",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-dec12l",
+      "id": "tecnodom:variant:tdv-verticale-murali-refrigerati-vulcano-sc-60",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-dec16l",
+      "id": "tecnodom:variant:tdv-verticale-murali-refrigerati-vulcano-vb-125",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-dec20l",
+      "id": "tecnodom:variant:tdv-verticale-murali-refrigerati-vulcano-vs-125",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-dec8l",
+      "id": "tecnodom:variant:tdv-verticale-semimurali-evo-evo-60",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-decav12l",
+      "id": "tecnodom:variant:tdv-verticale-semimurali-evo-evo-hot-60",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:catalog2025-decav8l",
+      "id": "tecnodom:variant:tdv-verticale-semimurali-evo-evo-lux-60",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:dent35",
+      "id": "tecnodom:variant:tdv-verticale-semimurali-evo-evo-lux-hot-60",
       "status": "request_failed"
     },
     {
-      "id": "sistemaproject:jet-500-plus",
-      "status": "HTTP_403"
-    },
-    {
-      "id": "sistemaproject:t1215",
-      "status": "HTTP_404"
-    },
-    {
-      "id": "sistemaproject:t1515",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t70206",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t70217",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80200",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80201",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80202",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80202l",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80203",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80204",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80205",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80205l700",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80206",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80206l700",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80207",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:catalog2025-t80208",
-      "status": "request_failed"
-    },
-    {
-      "id": "sistemaproject:unica-50p",
-      "status": "request_failed"
-    },
-    {
-      "id": "tecnodom:armadio-1400",
+      "id": "tecnodom:variant:tdv-verticale-semimurali-evo-evo-self-90",
       "status": "request_failed"
     }
   ]
