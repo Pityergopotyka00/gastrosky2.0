@@ -1,153 +1,17 @@
 {
-  "checked_at": "2026-12-12T18:41:58.244Z",
+  "checked_at": "2026-12-13T18:09:12.514Z",
   "total_products": 1219,
   "checked": 80,
-  "ok": 44,
-  "failed": 36,
+  "ok": 78,
+  "failed": 2,
   "skipped": 1139,
   "problems": [
     {
-      "id": "tecnodom:variant:tdv-verticale-semimurali-evok-evok-90",
+      "id": "coldline:a140-2me",
       "status": "request_failed"
     },
     {
-      "id": "tecnodom:variant:tdv-verticale-semimurali-evok-evok-hot-90",
-      "status": "request_failed"
-    },
-    {
-      "id": "tecnodom:variant:tdv-verticale-semimurali-evok-evok-l-2-porte-90",
-      "status": "request_failed"
-    },
-    {
-      "id": "tecnodom:variant:tdv-verticale-semimurali-evok-evok-l-2-porte-hot-90",
-      "status": "request_failed"
-    },
-    {
-      "id": "tecnodom:variant:tdv-verticale-semimurali-evok-evok-l-4-porte-90",
-      "status": "request_failed"
-    },
-    {
-      "id": "tecnodom:variant:tdv-verticale-semimurali-evok-evok-l-4-porte-hot-90",
-      "status": "request_failed"
-    },
-    {
-      "id": "tecnodom:variant:tdv-verticale-semimurali-evok-evok-lux-60",
-      "status": "request_failed"
-    },
-    {
-      "id": "tecnodom:variant:tdv-verticale-semimurali-evok-evok-lux-hot-60",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-lyn205-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-lyn205-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-lyn257-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-lyn257-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe10055m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe10055m-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe14070m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe14070m-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe16070m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe16070m-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe160m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe160m-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe256m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe256m-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe3012m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe3012m-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe320m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe320m-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe4015m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe4015m-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe4515m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe4515m-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe5025m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe5025m-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe6040m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe6040m-w",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe8040m-a",
-      "status": "request_failed"
-    },
-    {
-      "id": "aristarco:configuration:ari-phe8040m-w",
+      "id": "coldline:a55-1bfh",
       "status": "request_failed"
     }
   ]
