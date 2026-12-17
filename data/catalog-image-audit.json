@@ -1,297 +1,273 @@
 {
-  "checked_at": "2026-12-16T14:41:22.375Z",
+  "checked_at": "2026-12-17T10:15:00.614Z",
   "total_products": 1219,
   "checked": 80,
-  "ok": 8,
-  "failed": 72,
+  "ok": 14,
+  "failed": 66,
   "skipped": 1139,
   "problems": [
     {
-      "id": "fagor:19101409",
+      "id": "fagor:19114715",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101410",
+      "id": "fagor:19114716",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101411",
+      "id": "fagor:19114717",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101412",
+      "id": "fagor:19114718",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101413",
+      "id": "fagor:19114719",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101414",
+      "id": "fagor:19114720",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101415",
+      "id": "fagor:19114721",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101416",
+      "id": "fagor:19114722",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101417",
+      "id": "fagor:19114723",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101418",
+      "id": "fagor:19114724",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101419",
+      "id": "fagor:19114725",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101420",
+      "id": "fagor:19114726",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101421",
+      "id": "fagor:19114727",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101422",
+      "id": "fagor:19114728",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101423",
+      "id": "fagor:19114729",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101424",
+      "id": "fagor:19114730",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101491",
+      "id": "fagor:19114731",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19101748",
+      "id": "fagor:19114732",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19102977",
+      "id": "fagor:19114733",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19103128",
+      "id": "fagor:19114734",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19103129",
+      "id": "fagor:19114735",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19103250",
-      "status": "HTTP_403"
-    },
-    {
-      "id": "fagor:19103251",
-      "status": "HTTP_403"
-    },
-    {
-      "id": "fagor:19105381",
-      "status": "request_failed"
-    },
-    {
-      "id": "fagor:19107594",
-      "status": "request_failed"
-    },
-    {
-      "id": "fagor:19107615",
-      "status": "request_failed"
-    },
-    {
-      "id": "fagor:19107627",
-      "status": "request_failed"
-    },
-    {
-      "id": "fagor:19107800",
+      "id": "fagor:19114736",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19107811",
+      "id": "fagor:19114737",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19107820",
+      "id": "fagor:19114738",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19107822",
+      "id": "fagor:19114739",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19108800",
+      "id": "fagor:19114740",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19111025",
+      "id": "fagor:19114741",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19111026",
+      "id": "fagor:19114901",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19111266",
+      "id": "fagor:19114903",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19111321",
+      "id": "fagor:19114904",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19111322",
+      "id": "fagor:19115442",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19111543",
+      "id": "fagor:19115443",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19111548",
+      "id": "fagor:19115444",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19112566",
+      "id": "fagor:19115445",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19113859",
+      "id": "fagor:19115446",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19113860",
+      "id": "fagor:19115521",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19113861",
+      "id": "fagor:19115522",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19113862",
+      "id": "fagor:19115534",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19113863",
+      "id": "fagor:19115535",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19113864",
+      "id": "fagor:19115536",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19113866",
+      "id": "fagor:19115537",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19113867",
+      "id": "fagor:19115538",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114234",
+      "id": "fagor:19115539",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114689",
+      "id": "fagor:19115540",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114691",
+      "id": "fagor:19115541",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114692",
+      "id": "fagor:19115542",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114693",
+      "id": "fagor:19115550",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114694",
+      "id": "fagor:19115551",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114695",
+      "id": "fagor:19115553",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114696",
+      "id": "fagor:19115555",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114697",
+      "id": "fagor:19115556",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114698",
+      "id": "fagor:19115558",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114699",
+      "id": "fagor:19115559",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114702",
+      "id": "fagor:19115560",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114703",
+      "id": "fagor:19115938",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114704",
+      "id": "fagor:19115939",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114705",
+      "id": "fagor:ikore-apw-061-e-r-sw-s",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114706",
+      "id": "fagor:ikore-apw-0623-e-r-sw-s",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114707",
+      "id": "fagor:ikore-aw-061-e-r-sw",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114708",
+      "id": "fagor:ikore-aw-0623-e-r-sw",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114709",
+      "id": "fagor:ikore-aw-101-e-r-sw",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114710",
+      "id": "fagor:ikore-cpw-061-e-r-sw-s",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114711",
+      "id": "fagor:ikore-cpw-0623-e-r-sw-s",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114712",
+      "id": "fagor:ikore-cw-061-e-r-sw",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114713",
+      "id": "fagor:ikore-cw-0623-e-r-sw",
       "status": "request_failed"
     },
     {
-      "id": "fagor:19114714",
+      "id": "fagor:ikore-cw-101-e-r-sw",
       "status": "request_failed"
     }
   ]
