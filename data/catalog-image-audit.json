@@ -1,9 +1,90 @@
 {
-  "checked_at": "2026-12-18T09:55:09.175Z",
+  "checked_at": "2026-12-19T09:30:00.258Z",
   "total_products": 1219,
   "checked": 80,
-  "ok": 80,
-  "failed": 0,
+  "ok": 60,
+  "failed": 20,
   "skipped": 1139,
-  "problems": []
+  "problems": [
+    {
+      "id": "krupps:catalog2024-1153",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-207035",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-207054",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-208035",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-208052",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-208054",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-208055",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-208057",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-543300k",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-640200",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800052",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800057",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800200",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800201",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800202",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800211",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800216k",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:catalog2024-800220k",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:C432-S",
+      "status": "request_failed"
+    },
+    {
+      "id": "krupps:C537-BTS",
+      "status": "request_failed"
+    }
+  ]
 }
