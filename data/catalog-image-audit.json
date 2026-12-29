@@ -1,13 +1,33 @@
 {
-  "checked_at": "2026-12-28T12:01:43.957Z",
+  "checked_at": "2026-12-29T11:26:37.645Z",
   "total_products": 1219,
   "checked": 80,
-  "ok": 79,
-  "failed": 1,
+  "ok": 74,
+  "failed": 6,
   "skipped": 1139,
   "problems": [
     {
-      "id": "coldline:a140-2me",
+      "id": "coldline:a55-1bfh",
+      "status": "request_failed"
+    },
+    {
+      "id": "coldline:af80-2t",
+      "status": "request_failed"
+    },
+    {
+      "id": "coldline:ts17-1b-760",
+      "status": "request_failed"
+    },
+    {
+      "id": "coldline:ts17-1mjr-710",
+      "status": "request_failed"
+    },
+    {
+      "id": "coldline:vp25-13nl",
+      "status": "request_failed"
+    },
+    {
+      "id": "coldline:w5u",
       "status": "request_failed"
     }
   ]
